@@ -1,7 +1,7 @@
-# hussini.me
+# jahed.me
 
 Personal site — a single self-contained `index.html` (HTML + CSS + a little JS, no build step).
-Hosted on GitHub Pages at [hussini.me](https://hussini.me).
+Hosted on GitHub Pages at [jahed.me](https://jahed.me).
 
 ## Structure
 
